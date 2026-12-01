@@ -1,0 +1,16 @@
+.venv/
+.venv312/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/
+.DS_Store
+.vscode/
+.idea/
+.env
+.env.*
+# Detailed backtesting outputs
+results/**/*_performance.csv
+results/**/*_weights.csv
+results/**/*_predictions.csv
