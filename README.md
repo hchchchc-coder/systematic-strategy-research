@@ -173,28 +173,21 @@ where the decay factor is 0.94.
 
 The recursion preserves positive semidefiniteness and incorporates changing cross-asset dependencies.
 
+
 ### Constrained Mean-Variance Optimisation
 
 Portfolio weights are obtained by solving:
 
-$$
-\max_w
-\left[
-w^\top\hat{\mu}_t
--
-\frac{\lambda}{2}w^\top\Sigma_t w
--
-c\lVert w-w_{\mathrm{prev}}\rVert_1
-\right]
-$$
+```math
+\max_w \left[ w^\top \hat{\mu}_t - \frac{\lambda}{2} w^\top \Sigma_t w - c \lVert w-w_{\mathrm{prev}}\rVert_1 \right]
+```
 
 subject to:
 
-$$
-\sum_i w_i = 1,
-\qquad
-0 \leq w_i \leq 0.30.
-$$
+```math
+\sum_i w_i = 1, \qquad 0 \leq w_i \leq 0.30.
+```
+
 
 The baseline configuration uses:
 
